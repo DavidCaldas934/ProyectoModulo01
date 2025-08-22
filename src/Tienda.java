@@ -124,13 +124,13 @@ public class Tienda {
 
         // Aplicar descuento si total >= 50
         double descuentoTotal = 0;
-        if (total >= 50) {
-            descuentoTotal = total * 0.10;
+        if (total >= 80) {
+            descuentoTotal = total * 0.50;
         }
         double totalFinal = total - descuentoTotal;
 
         // Mostrar resumen final
-        System.out.println("\n=== Resumen de compra ===");
+        System.out.println("\n=== Resumen de compra ===\n");
         System.out.printf("%-10s %-10s %-15s %-10s%n", "Producto", "Cantidad", "Precio Unitario", "Subtotal");
         System.out.println("------------------------------------------------------");
         for (int i = 0; i < carrito.size(); i++) {
@@ -146,7 +146,7 @@ public class Tienda {
         System.out.printf("Descuento aplicado: S/ %.2f%n", descuentoTotal);
         System.out.printf("Total a pagar: S/ %.2f%n", totalFinal);
         System.out.println("==============================\n");
-        System.out.println("Gracias por su compra. Saliendo del sistema...");
+        System.out.println("Gracias por su compra.");
         System.exit(0); // Salida automática
     }
 }
